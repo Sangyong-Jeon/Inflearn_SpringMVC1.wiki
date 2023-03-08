@@ -6,6 +6,7 @@
 ### 서블릿
 - [Hello 서블릿](https://github.com/Sangyong-Jeon/Inflearn_SpringMVC1/wiki/Hello-서블릿)
 - [HttpServletRequest](https://github.com/Sangyong-Jeon/Inflearn_SpringMVC1/wiki/HttpServletRequest)
+- [HTTP 요청 데이터](https://github.com/Sangyong-Jeon/Inflearn_SpringMVC1/wiki/HTTP-요청-데이터)
 
 ### MVC 프레임워크 만들기
 - [프론트 컨트롤러 패턴 소개](https://github.com/Sangyong-Jeon/Inflearn_SpringMVC1/wiki/프론트-컨트롤러-패턴-소개)
