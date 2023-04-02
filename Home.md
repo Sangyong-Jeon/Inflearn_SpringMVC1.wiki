@@ -12,6 +12,7 @@
 
 ### 서블릿, JSP, MVC 패턴
 - [서블릿으로 회원 관리 앱 애플리케이션 만들기](https://github.com/Sangyong-Jeon/Inflearn_SpringMVC1/wiki/서블릿으로-회원-관리-웹-애플리케이션-만들기)
+- [JSP로 회원 관리 웹 애플리케이션 만들기](https://github.com/Sangyong-Jeon/Inflearn_SpringMVC1/wiki/JSP로-회원-관리-웹-애플리케이션-만들기)
 
 ### MVC 프레임워크 만들기
 - [프론트 컨트롤러 패턴 소개](https://github.com/Sangyong-Jeon/Inflearn_SpringMVC1/wiki/프론트-컨트롤러-패턴-소개)
