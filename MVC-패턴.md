@@ -220,8 +220,3 @@ dispatcher.forward(request, response);
   - 따라서 프론트 컨트롤러(Front Controller) 패턴 필요함
 
 > 위 한계를 극복한 스프링 MVC의 핵심은 프론트 컨트롤러이다
-
-
-
-MVC 덕분에 컨트롤러 로직과 뷰 로직을 확실하게 분리한 것을 확인할 수 있음.
-향후 화면 수정 시 뷰 로직만 변경하면 됨.
