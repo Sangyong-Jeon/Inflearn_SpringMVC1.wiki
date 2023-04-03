@@ -18,3 +18,7 @@
 ### MVC 프레임워크 만들기
 - [프론트 컨트롤러 패턴 소개](https://github.com/Sangyong-Jeon/Inflearn_SpringMVC1/wiki/프론트-컨트롤러-패턴-소개)
 - [프론트 컨트롤러 도입](https://github.com/Sangyong-Jeon/Inflearn_SpringMVC1/wiki/프론트-컨트롤러-도입)
+
+### 스프링 MVC - 구조 이해
+- [스프링 MVC전체 구조](https://github.com/Sangyong-Jeon/Inflearn_SpringMVC1/wiki/스프링-MVC-전체-구조)
+- [핸들러 매핑과 핸들러 어댑터](https://github.com/Sangyong-Jeon/Inflearn_SpringMVC1/wiki/핸들러-매핑과-핸들러-어댑터)
