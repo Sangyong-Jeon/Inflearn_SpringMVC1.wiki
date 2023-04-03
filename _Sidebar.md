@@ -21,3 +21,4 @@
 
 ### 스프링 MVC - 구조 이해
 - [스프링 MVC전체 구조](https://github.com/Sangyong-Jeon/Inflearn_SpringMVC1/wiki/스프링-MVC-전체-구조)
+- [핸들러 매핑과 핸들러 어댑터](https://github.com/Sangyong-Jeon/Inflearn_SpringMVC1/wiki/핸들러-매핑과-핸들러-어댑터)
